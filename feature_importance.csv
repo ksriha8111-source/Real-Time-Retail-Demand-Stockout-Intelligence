@@ -1,0 +1,11 @@
+Feature,Importance
+numeric__current_stock,0.35826822148420717
+numeric__avg_daily_demand,0.3415910793859546
+numeric__lead_time_days,0.2985247652010931
+numeric__unit_price,0.0009951911054220696
+category__category_Stationery,0.0004009305793548028
+category__category_Household,7.993363597923433e-05
+numeric__supplier_reliability,7.565061048892957e-05
+category__category_Electronics,3.773459684321161e-05
+category__category_Groceries,2.6493400656848277e-05
+category__category_Beverages,0.0
