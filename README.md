@@ -29,3 +29,17 @@ Retail inventory dataset containing 5,000 unique products.
 - main.py
 - check_dataset.py
 - Models and analysis reports
+
+- ## Installation and Execution
+
+### 1. Clone the Repository
+
+git clone https://github.com/ksriha8111-source/Real-Time-Retail-Demand-Stockout-Intelligence.git
+
+### 2. Install Dependencies
+
+pip install -r requirements.txt
+
+### 3. Run the Application
+
+streamlit run app.py
